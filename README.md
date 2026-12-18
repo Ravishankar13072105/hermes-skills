@@ -8,7 +8,7 @@
 
 - **30+ heterogeneous lab environments** delivered using these skills (Proxmox, Nutanix, ESXi, Veeam, Splunk, Guacamole, HPE VM Essentials, Citrix/NetScaler, VCF, Cloudera CML, IBM stack)
 - **~80% reduction** in manual ops time for repeatable tasks (VM deploy, snapshot cleanup, backup config, cluster health checks, lab builds)
-- **12+ Hermes skills** + **8 MCP servers** in daily production use
+- **10+ Hermes skills** + **8 MCP servers** in daily production use
 - **Workload absorption:** Equivalent of 3-person ops team handled via automation
 
 ## 📦 Skills in This Repo
@@ -21,7 +21,7 @@
 
 ## ⚠️ Honest Disclaimers
 
-- **Nutanix/Veeam/Splunk/Citrix/VCF/Cloudera/IBM:** I deploy and configure these for lab environments. I am *not* a production admin for these platforms — currently preparing for **NCP-MCI** (Nutanix) to deepen cluster operations expertise.
+- **Nutanix/Veeam/Splunk/Citrix/VCF/Cloudera/IBM:** I deploy and configure these for lab environments. I am *not* a production admin for these platforms — I have built many labs for each and use them for validation.
 - **Scope:** These skills run in *lab/proof-of-concept* environments. They are not hardened for multi-tenant production workloads.
 - **AI layer:** Hermes + skills + MCPs are my *automation engine*. The skills are deterministic (scripts + API calls); Hermes orchestrates them.
 - **Credential hygiene:** All lab deliverables and lab VM accounts use ONLY lab-layer credentials. NEVER datacenter/PVE/host credentials in guides, screenshots, or lab VM accounts — same sweep applied before publishing.
@@ -42,7 +42,7 @@ See [docs/metrics.md](docs/metrics.md) — before/after measurements in *my lab 
 
 ```bash
 # Clone and symlink into Hermes skills dir
-git clone git@github.com:Rowdy2105/hermes-skills.git
+git clone git@github.com:Ravishankar13072105/hermes-skills.git
 ln -s ~/github/hermes-skills/skills/* ~/.hermes/skills/automation/
 ```
 
