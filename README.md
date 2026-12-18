@@ -8,7 +8,7 @@
 
 - **30+ heterogeneous lab environments** delivered using these skills (Proxmox, Nutanix, ESXi, Veeam, Splunk, Guacamole, HPE VM Essentials, Citrix/NetScaler, VCF, Cloudera CML, IBM stack)
 - **~80% reduction** in manual ops time for repeatable tasks (VM deploy, snapshot cleanup, backup config, cluster health checks, lab builds)
-- **10+ Hermes skills** + **8 MCP servers** in daily production use
+- **Hermes skills + MCP servers** in daily production use
 - **Workload absorption:** Equivalent of 3-person ops team handled via automation
 
 ## 📦 Skills in This Repo
@@ -32,7 +32,7 @@ Skills compose via Hermes + MCP servers:
 - **Lab provisioning** orchestrates the full lifecycle (assess → generate → delegate → provision → verify → report → document)
 - **VM unattended build** handles Windows (specialise pass + setup.cmd + disk-counter monitoring) and Linux (seed ISO + schema lint + name-based netplan)
 - **Research/crawl** enforces multi-source register, cross-check, verdict-first synthesis
-- **MCP servers** (8): Proxmox, Nutanix, Veeam, Splunk, Guacamole, ESXi, PVE REST, Nutanix API — driven by skills, not direct agent calls
+- **MCP servers** (Proxmox, Nutanix, Veeam, Splunk, Guacamole, ESXi, PVE REST, Nutanix API) — driven by skills, not direct agent calls
 
 ## 📊 Metrics
 
