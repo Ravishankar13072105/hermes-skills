@@ -1,0 +1,30 @@
+name: Validate Skills
+
+on: [push, pull_request]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check SKILL.md frontmatter
+        run: |
+          for f in skills/*/SKILL.md; do
+            echo "Validating $f..."
+            head -30 "$f" | grep -q "^name:" || { echo "❌ Missing 'name' in $f"; exit 1; }
+            head -30 "$f" | grep -q "^description:" || { echo "❌ Missing 'description' in $f"; exit 1; }
+            head -30 "$f" | grep -q "^version:" || { echo "❌ Missing 'version' in $f"; exit 1; }
+          done
+          echo "✅ All skills have required frontmatter"
+      - name: Validate YAML syntax in references
+        run: |
+          find skills -name "*.yaml" -o -name "*.yml" | xargs -r python3 -c "
+import yaml, sys
+for f in sys.argv[1:]:
+    try:
+        yaml.safe_load(open(f))
+    except Exception as e:
+        print(f'❌ {f}: {e}')
+        sys.exit(1)
+print('✅ All YAML valid')
+"
